@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "id": "fs-gamemode",
+  "version": "1.0.0",
+  "name": "Fs-Gamemode",
+  "description": "Fake gamemode widoczny tylko u ciebie",
+  "environment": "client",
+  "entrypoints": { "client": ["pl.fs.gamemode.FsGamemode"] },
+  "mixins": ["fs-gamemode.mixins.json"],
+  "depends": { "fabricloader": ">=0.16.0", "minecraft": "1.21.4", "java": ">=21", "fabric-api": "*" }
+}
