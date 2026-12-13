@@ -9,8 +9,11 @@ jobs:
         with:
           distribution: temurin
           java-version: 21
-      - run: chmod +x gradlew && ./gradlew build
+      - run: |
+          cd "$(dirname "$(find . -name settings.gradle | head -n 1)")"
+          chmod +x gradlew
+          ./gradlew build
       - uses: actions/upload-artifact@v4
         with:
           name: Fs-Gamemode
-          path: build/libs/*.jar
+          path: '**/build/libs/*.jar'
