@@ -1,7 +1,0 @@
-{
-  "required": true,
-  "package": "pl.fs.gamemode.mixin",
-  "compatibilityLevel": "JAVA_21",
-  "client": ["ConnectionMixin", "PlayHandlerMixin", "PlayerListEntryAccessor"],
-  "injectors": { "defaultRequire": 1 }
-}
