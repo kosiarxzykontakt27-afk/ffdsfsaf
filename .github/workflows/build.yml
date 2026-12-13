@@ -15,5 +15,5 @@ jobs:
           ./gradlew build
       - uses: actions/upload-artifact@v4
         with:
-          name: Fs-Gamemode
+          name: Vape-Client
           path: '**/build/libs/*.jar'
